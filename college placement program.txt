@@ -1,0 +1,56 @@
+college [lacement:
+
+
+#include <stdio.h>
+
+int main()
+{
+    int CSE, ECE, MECH;
+
+    printf("Enter the no. of students placed in CSE: ");
+    scanf("%d", &CSE);
+
+    printf("Enter the no. of students placed in ECE: ");
+    scanf("%d", &ECE);
+
+    printf("Enter the no. of students placed in MECH: ");
+    scanf("%d", &MECH);
+
+    // Condition 1: Check negative inputs
+    if (CSE < 0 || ECE < 0 || MECH < 0)
+    {
+        printf("Input is Invalid");
+    }
+
+    // Condition 2: Check zero placements
+    else if (CSE == 0 || ECE == 0 || MECH == 0)
+    {
+        printf("None of the department has got the highest placement");
+    }
+
+    // Condition 3: Check equal placements
+    else if (CSE == ECE && ECE == MECH)
+    {
+        printf("None of the department has got the highest placement");
+    }
+
+    // Condition 4: Find highest placement
+    else if (CSE > ECE && CSE > MECH)
+    {
+        printf("Highest placement CSE");
+    }
+    else if (ECE > CSE && ECE > MECH)
+    {
+        printf("Highest placement ECE");
+    }
+    else if (MECH > CSE && MECH > ECE)
+    {
+        printf("Highest placement MECH");
+    }
+    else
+    {
+        printf("None of the department has got the highest placement");
+    }
+
+    return 0;
+}
